@@ -1,0 +1,89 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.caixa {
+    padding: 20px;
+}
+
+.logo {
+    width: 130px; /* largura */
+}
+
+.link-voce {
+    color: #FF0000; /* troca a cor do texto */
+    margin-left: 30px; /* margin do lado esquerdo*/
+    font-size: 20px; /* tamanho da fonte */
+    font-weight: 700; /* grossura da fonte */
+    cursor: pointer;
+}
+
+.link-voce:hover {
+    text-decoration: underline;
+}
+
+.link-empresa:hover {
+    text-decoration: underline;
+}
+
+.link-empresa {
+    color: #000;
+    margin-left: 30px; /* margin do lado esquerdo*/
+    font-size: 20px; /* tamanho da fonte */
+    cursor: pointer;
+}
+
+.background {
+    width: 100%;
+}
+
+h3 {
+    margin-left: 200px;
+    margin-top: 60px; /* margem em cima */
+    font-size: 40px;
+}
+
+ul {
+    display: flex; /* ganha poderes para manipular as li */
+    justify-content: center; /* só é possível utilizar após usar o display flex */
+    gap: 30px; /* gera espaçamento entre os items e só pode usar após o display flex */
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.imagem-produto:hover {
+    height: 100px;
+    justify-content: center;
+    cursor: pointer;
+    align-items: center;
+}
+
+
+li {
+    height: 150px; /* altura do elemento */
+    width: 190px; /* largura */
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    padding-top: 30px;
+    display: inline-block;
+}
+
+li:hover {
+    background-color:#e0e0e0 ;
+    height: 180px;
+    cursor: pointer;
+}
+
+.imagem-produto {
+    width: 60px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+p {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+}
